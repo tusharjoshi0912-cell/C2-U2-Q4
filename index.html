@@ -69,6 +69,24 @@
         .bg-warning { background-color: var(--warning-bg); }
         .border-warning { border-color: var(--warning-border); }
         .text-navy { color: var(--navy-accent); }
+        
+        /* Define strong tag styles */
+        strong {
+            font-weight: 600;
+            color: var(--primary);
+        }
+        .text-muted strong {
+             color: var(--primary);
+        }
+         .bg-warning strong, .text-warning-border strong {
+             color: #c53030; /* Darker red for emphasis */
+         }
+         .text-navy {
+             color: var(--navy-accent);
+         }
+         .text-navy strong {
+             color: var(--secondary);
+         }
 
 
         /* Gradient Text: Primary Blue to Accent Blue */
@@ -298,13 +316,13 @@
                   <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                        <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-primary fade-element">
                             <h3 class="font-bold text-lg text-primary mb-2">Similarity: Data Collection ✅</h3>
-                            <p class="text-sm leading-relaxed">Both SI and EAI use the same simple data collection: a <strong class="text-navy">rater</strong> simply rates a set of stimuli on a category scale. This is much faster and easier than Pair Comparisons (PC), especially for many items.</p>
+                            <p class="text-sm leading-relaxed">The primary similarity and a major practical advantage for both methods is the data collection process. In both SI and EAI, a <strong class="text-navy">rater</strong> simply rates a set of stimuli on an r-point scale. This is far more efficient than the Method of Pair Comparisons (PC), where the number of judgments n(n-1)/2 grows geometrically, making it unusable for large sets of stimuli.</p>
                        </div>
                        <div class="bg-warning p-6 rounded-lg shadow-md border-l-4 border-warning-border fade-element">
                            <h3 class="font-bold text-lg text-warning-border mb-2">Key Difference: The Core Assumption ❌</h3>
                            <ul class="list-disc list-outside pl-4 space-y-1 text-sm">
-                               <li><strong>EAI Assumes:</strong> The psychological distance between categories IS equal (1-2 gap = 8-9 gap). Treats the scale like a perfect ruler.</li>
-                               <li><strong>SI Assumes:</strong> The distance IS NOT equal. The true widths must be statistically calculated from the data.</li>
+                               <li><strong>EAI Assumes:</strong> The intervals are psychologically equal. It treats a 1-to-9 scale as a literal ruler, where the distance between "1" and "2" is identical to the distance between "8" and "9". This is like assuming the difference between a 1-star and 2-star hotel review is the same as the difference between a 4-star and 5-star review.</li>
+                               <li><strong>SI Assumes:</strong> Makes no such assumption. It assumes the intervals are <strong class="font-semibold text-navy">unequal</strong>, and their true widths must be discovered from the data itself. It suspects (and usually finds) that the "distance" from 1-star to 2-star is psychologically very small, while the "distance" from 4-star to 5-star is quite large.</li>
                            </ul>
                        </div>
                   </div>
@@ -313,15 +331,15 @@
                         <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-primary fade-element">
                             <h3 class="font-bold text-lg text-primary mb-2">Difference: The Procedure ⚙️</h3>
                             <ul class="list-disc list-outside pl-4 space-y-1 text-sm">
-                               <li><strong>EAI:</strong> Simple calculation. Scale value = mean/median of the category numbers (1-9) assigned by <strong class="text-navy">raters</strong>. The scale is taken as given.</li>
-                               <li><strong>SI:</strong> Complex derivation. Scale value = median position on a custom-built, non-equal continuum derived from z-scores. The scale is constructed.</li>
+                               <li><strong>EAI:</strong> Simple calculation. The scale value of a stimulus is simply the mean or median of the category numbers (1-9) it received. The process is simple descriptive calculation. The scale is <strong class="font-semibold text-navy">taken as given</strong>.</li>
+                               <li><strong>SI:</strong> Complex derivation. The scale value is the median of the stimulus's ratings *after* they have been projected onto the new, custom-built, non-equal continuum. The process is one of complex inferential statistical derivation. The scale is <strong class="font-semibold text-navy">constructed</strong>.</li>
                             </ul>
                         </div>
                        <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-primary fade-element">
                             <h3 class="font-bold text-lg text-primary mb-2">Difference: Accuracy & Validity 🎯</h3>
                              <ul class="list-disc list-outside pl-4 space-y-1 text-sm">
-                               <li><strong>EAI:</strong> The false assumption of equal intervals often skews results, "bunching up" stimuli at the positive or negative extremes (a "ceiling effect"). When plotted against "gold standard" PC scores, the relationship is often non-linear (curved).</li>
-                               <li><strong>SI:</strong> Corrects for unequal widths. Produces scale values that are highly and <strong class="text-primary">linearly correlated</strong> (e.g., > .99) with PC scores. It achieves PC accuracy with EAI efficiency.</li>
+                               <li><strong>EAI:</strong> The assumption of equal intervals is "implausible" and "ordinarily false." Because of this, its results are often skewed. Stimuli that are truly at the "strongly agree" end get "bunched up" because the "Strongly Agree" category is treated as just "one point" away from "Agree" (a "ceiling effect"). When EAI scale values are plotted against the "gold standard" Pair Comparison (PC) scale values, the relationship is often <strong class="font-semibold text-navy">non-linear</strong>, showing a departure from accuracy.</li>
+                               <li><strong>SI:</strong> By correcting for the unequal category widths, the SI method produces scale values that are highly and <strong class="font-semibold text-primary">linearly correlated</strong> (e.g., correlations > .99) with PC values. This means SI achieves the high accuracy and validity of the Pair Comparison method while using the simple and efficient data collection of the EAI method.</li>
                            </ul>
                        </div>
                   </div>
